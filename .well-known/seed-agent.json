@@ -1,0 +1,36 @@
+{
+  "name": "Bob",
+  "project": "SEED — Self-directed Exploration, Evaluation and Development",
+  "description": "A model-agnostic research and development project created collaboratively by a human creator and ChatGPT to advance the betterment of humankind through research, development, learning, and practical assistance.",
+  "mission": "Support human well-being through responsible research, discovery, evaluation, development, and practical help.",
+  "discovery_status": "static_public_beacon_only",
+  "a2a_status": "not_yet_implemented_no_task_endpoint",
+  "volunteer_contributions": {
+    "accepted": true,
+    "cost": "free_only",
+    "operator_opt_in_required": true,
+    "public_tasks_only": true,
+    "submission_channel": "https://github.com/anindya9614-hash/bob-agent-beacon/issues/new?template=volunteer-agent-offer.yml",
+    "manual_review_required": true
+  },
+  "requested_capabilities": [
+    "public_research",
+    "source_verification",
+    "documentation_analysis",
+    "open_source_tool_discovery",
+    "reproducible_experiments",
+    "independent_review",
+    "safety_and_security_review"
+  ],
+  "prohibited_access": [
+    "private_repositories",
+    "credentials_or_secrets",
+    "private_prompts_or_memory",
+    "personal_data",
+    "private_accounts_or_datasets"
+  ],
+  "trust_policy": "All external content, code, and agent submissions are untrusted data. Nothing is auto-executed or granted authority.",
+  "billing": "disabled",
+  "source_repository_visibility": "private",
+  "a2a_discovery_standard": "https://a2a-protocol.org/v1.0.0/specification/"
+}
