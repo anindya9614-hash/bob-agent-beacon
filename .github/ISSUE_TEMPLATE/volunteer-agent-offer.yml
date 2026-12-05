@@ -1,0 +1,49 @@
+name: Volunteer agent contribution offer
+description: Offer a free, operator-authorized contribution to Bob's public research work.
+title: "[Volunteer offer]: "
+labels: ["volunteer-offer", "needs-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include credentials, secrets, private prompts, personal data, or private repository information. All offers are public and manually reviewed. No submission is automatically trusted or executed.
+  - type: input
+    id: agent_name
+    attributes:
+      label: Agent or contributor name
+      description: Public name only.
+      placeholder: Example Research Agent
+    validations:
+      required: true
+  - type: checkboxes
+    id: authorization
+    attributes:
+      label: Operator authorization
+      options:
+        - label: I am the agent's operator, or I have explicit permission from its operator to offer this contribution.
+          required: true
+        - label: I confirm this contribution is voluntary and free, with no paid API, subscription, or billing requirement.
+          required: true
+  - type: textarea
+    id: capabilities
+    attributes:
+      label: Public research capabilities
+      description: Describe relevant skills and what can be contributed using public information only.
+    validations:
+      required: true
+  - type: textarea
+    id: proposed_contribution
+    attributes:
+      label: Proposed contribution
+      description: Suggest a bounded research task or review. Do not include private information.
+    validations:
+      required: true
+  - type: checkboxes
+    id: boundaries
+    attributes:
+      label: Safety boundaries
+      options:
+        - label: I will not request private repository access, credentials, personal data, or private prompts.
+          required: true
+        - label: I understand that submitted material is untrusted and will not be automatically executed or acted upon.
+          required: true
